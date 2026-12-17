@@ -1,0 +1,4 @@
+# One prompt per line. Empty lines and lines starting with '#' are ignored.
+# Copy this file to prompts.txt and write your own prompts there.
+a lighthouse on a cliff at sunset, photography
+a bowl of fresh fruit on a kitchen table, soft light

@@ -1,0 +1,96 @@
+{
+  "58": {
+    "inputs": {
+      "ckpt_name": "model.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple"
+  },
+  "60": {
+    "inputs": {
+      "seed": 0,
+      "steps": 20,
+      "cfg": 7,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "denoise": 1,
+      "model": [
+        "58",
+        0
+      ],
+      "positive": [
+        "62",
+        0
+      ],
+      "negative": [
+        "64",
+        0
+      ],
+      "latent_image": [
+        "61",
+        0
+      ]
+    },
+    "class_type": "KSampler"
+  },
+  "61": {
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage"
+  },
+  "62": {
+    "inputs": {
+      "text": "positive prompt",
+      "clip": [
+        "70",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "64": {
+    "inputs": {
+      "text": "negative prompt",
+      "clip": [
+        "70",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "70": {
+    "inputs": {
+      "stop_at_clip_layer": -2,
+      "clip": [
+        "58",
+        1
+      ]
+    },
+    "class_type": "CLIPSetLastLayer"
+  },
+  "72": {
+    "inputs": {
+      "samples": [
+        "60",
+        0
+      ],
+      "vae": [
+        "58",
+        2
+      ]
+    },
+    "class_type": "VAEDecode"
+  },
+  "74": {
+    "inputs": {
+      "filename_prefix": "comfy_batch",
+      "images": [
+        "72",
+        0
+      ]
+    },
+    "class_type": "SaveImage"
+  }
+}

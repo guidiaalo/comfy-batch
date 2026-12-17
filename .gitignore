@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Virtual environments ---
+myvenv/
+venv/
+.venv/
+env/
+
+# --- Secrets and local settings ---
+.env
+.env.*
+
+# --- Your own inputs (each user provides these) ---
+/workflow_api.json
+/prompts.txt
+
+# --- Generated output (images, manifests) ---
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# --- Models (large, never in the repository) ---
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# --- System and editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
