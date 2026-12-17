@@ -28,6 +28,7 @@ outputs/
 *.jpg
 *.jpeg
 *.webp
+*.mp4
 
 # --- Models (large, never in the repository) ---
 *.safetensors
